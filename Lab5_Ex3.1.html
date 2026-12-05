@@ -68,6 +68,23 @@
             font-weight: 600;
         }
 
+        .student-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            margin: 14px 0 0;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .student-details p {
+            margin: 0;
+        }
+
+        .student-details strong {
+            color: var(--text);
+        }
+
         .intro {
             max-width: 680px;
             margin: 18px 0 0;
@@ -163,6 +180,10 @@
             text-decoration: underline;
         }
 
+        .video-link {
+            margin-top: 0;
+        }
+
         footer {
             padding: 20px 16px;
             border-top: 1px solid var(--border);
@@ -205,6 +226,10 @@
             <p class="eyebrow">Trang giới thiệu cá nhân</p>
             <h1>Vũ Nguyễn Lam Trà</h1>
             <span class="student-id">MSSV: B2605474</span>
+            <div class="student-details" aria-label="Thông tin sinh viên">
+                <p><strong>Khóa:</strong> K52</p>
+                <p><strong>Trường:</strong> CNTT&amp;TT - Đại học Cần Thơ</p>
+            </div>
             <p class="intro">
                 Xin chào! Mình là Vũ Nguyễn Lam Trà. Đây là trang giới thiệu cá nhân,
                 đồng thời là nơi trưng bày một số sản phẩm học tập thuộc Lab 05 về
@@ -254,8 +279,8 @@
 
                 <article class="card">
                     <div class="card-content">
-                        <h3>3. Video minh họa</h3>
-                        <p>Video về lợi ích của công nghệ số.</p>
+                        <h3>3. Video YouTube - Nhiệm vụ 2.2</h3>
+                        <p>Video minh họa về lợi ích của công nghệ số trong học tập.</p>
                     </div>
                     <iframe
                         class="video-frame"
@@ -266,6 +291,15 @@
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         allowfullscreen>
                     </iframe>
+                    <div class="card-content">
+                        <a
+                            class="text-link video-link"
+                            href="https://www.youtube.com/watch?v=wJvpPujjCKo"
+                            target="_blank"
+                            rel="noopener">
+                            Xem video trực tiếp trên YouTube
+                        </a>
+                    </div>
                 </article>
             </div>
         </section>
